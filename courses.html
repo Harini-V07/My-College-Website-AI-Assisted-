@@ -1,0 +1,214 @@
+<!DOCTYPE html>
+
+<html lang="en">
+<head>
+<meta charset="UTF-8">
+<meta name="viewport" content="width=device-width, initial-scale=1.0">
+<title>Courses - SA Engineering College</title>
+
+<style>
+*{
+    margin:0;
+    padding:0;
+    box-sizing:border-box;
+    font-family:Arial, Helvetica, sans-serif;
+}
+
+body{
+    background:#f4f6f9;
+    color:#333;
+}
+
+/* Header */
+header{
+    background:#002147;
+    color:white;
+    padding:20px;
+    position:sticky;
+    top:0;
+    z-index:1000;
+}
+
+header h1{
+    text-align:center;
+    margin-bottom:10px;
+}
+
+nav{
+    text-align:center;
+}
+
+nav a{
+    color:white;
+    text-decoration:none;
+    margin:0 15px;
+    font-size:18px;
+    font-weight:bold;
+}
+
+nav a:hover{
+    color:#ffd700;
+}
+
+/* Hero Banner */
+.hero{
+    background:linear-gradient(rgba(0,33,71,0.8),rgba(0,33,71,0.8)),
+    url('https://images.unsplash.com/photo-1523050854058-8df90110c9f1?auto=format&fit=crop&w=1500&q=80');
+    background-size:cover;
+    background-position:center;
+    color:white;
+    text-align:center;
+    padding:80px 20px;
+}
+
+.hero h2{
+    font-size:48px;
+    margin-bottom:15px;
+}
+
+.hero p{
+    font-size:20px;
+}
+
+/* Courses Section */
+.content{
+    width:90%;
+    margin:50px auto;
+}
+
+.course-container{
+    display:grid;
+    grid-template-columns:repeat(auto-fit,minmax(300px,1fr));
+    gap:25px;
+}
+
+.course{
+    background:white;
+    padding:25px;
+    border-radius:12px;
+    box-shadow:0 4px 12px rgba(0,0,0,0.1);
+    transition:0.3s;
+    border-top:5px solid #002147;
+}
+
+.course:hover{
+    transform:translateY(-8px);
+    box-shadow:0 10px 20px rgba(0,0,0,0.15);
+}
+
+.course h3{
+    color:#002147;
+    margin-bottom:12px;
+    font-size:22px;
+}
+
+.course p{
+    color:#555;
+    line-height:1.7;
+}
+
+/* Footer */
+footer{
+    background:#002147;
+    color:white;
+    text-align:center;
+    padding:20px;
+    margin-top:50px;
+}
+</style>
+
+</head>
+<body>
+
+<header>
+    <h1>SA Engineering College</h1>
+
+```
+<nav>
+    <a href="index.html">Home</a>
+    <a href="courses.html">Courses</a>
+    <a href="contact.html">Contact</a>
+</nav>
+```
+
+</header>
+
+<section class="hero">
+    <h2>Courses Offered</h2>
+    <p>Explore our Undergraduate and Postgraduate Programs</p>
+</section>
+
+<section class="content">
+
+<div class="course-container">
+
+<div class="course">
+<h3>Computer Science and Engineering (CSE)</h3>
+<p>Software Development, Artificial Intelligence, Data Structures, Cloud Computing, Networking and Software Engineering.</p>
+</div>
+
+<div class="course">
+<h3>Information Technology (IT)</h3>
+<p>Web Technologies, Cyber Security, Cloud Computing, Database Systems and Software Development.</p>
+</div>
+
+<div class="course">
+<h3>Artificial Intelligence and Data Science (AIDS)</h3>
+<p>Machine Learning, Data Analytics, Artificial Intelligence, Big Data and Predictive Modeling.</p>
+</div>
+
+<div class="course">
+<h3>Artificial Intelligence and Machine Learning (AIML)</h3>
+<p>Deep Learning, Neural Networks, AI Applications, Intelligent Systems and Automation.</p>
+</div>
+
+<div class="course">
+<h3>Computer Science and Business Systems (CSBS)</h3>
+<p>Computer Science integrated with Business Management, Analytics and Professional Skills.</p>
+</div>
+
+<div class="course">
+<h3>Cyber Security</h3>
+<p>Ethical Hacking, Network Security, Cryptography, Digital Forensics and Cyber Defense.</p>
+</div>
+
+<div class="course">
+<h3>Electronics and Communication Engineering (ECE)</h3>
+<p>Communication Systems, Embedded Systems, IoT, Signal Processing and VLSI Design.</p>
+</div>
+
+<div class="course">
+<h3>Electrical and Electronics Engineering (EEE)</h3>
+<p>Power Systems, Electrical Machines, Renewable Energy and Industrial Automation.</p>
+</div>
+
+<div class="course">
+<h3>Mechanical Engineering</h3>
+<p>Manufacturing Technology, Robotics, CAD/CAM, Thermal Engineering and Industrial Design.</p>
+</div>
+
+<div class="course">
+<h3>Civil Engineering</h3>
+<p>Construction Technology, Structural Engineering, Surveying, Transportation and Environmental Engineering.</p>
+</div>
+
+<div class="course">
+<h3>MBA</h3>
+<p>Management, Finance, Marketing, Human Resources, Entrepreneurship and Business Analytics.</p>
+</div>
+
+<div class="course">
+<h3>MCA</h3>
+<p>Advanced Software Development, Database Management, Programming and Application Development.</p>
+</div>
+
+</div>
+
+</section>
+
+<footer>
+    <p>&copy; 2026 SA Engineering College. All Rights Reserved.</p>
+</footer>
+
+</body>
+</html>
